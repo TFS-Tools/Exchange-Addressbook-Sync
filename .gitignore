@@ -1,0 +1,10 @@
+# Old versions and archives
+Old versions/
+
+# Run data (contains real data)
+sync_state.json
+logs/
+*.log
+
+# Local tool settings
+.claude/

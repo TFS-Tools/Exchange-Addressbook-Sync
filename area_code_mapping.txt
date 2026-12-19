@@ -1,0 +1,13 @@
+# Example area-code to licence-plate mapping
+# Format: areaCode=CODE
+# Lines starting with # are ignored
+
+030=B
+040=HH
+069=F
+0711=S
+0721=KA
+089=M
+0211=D
+02131=NE
+0511=H
